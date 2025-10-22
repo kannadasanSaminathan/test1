@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ireland Electric Provider Comparison</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ireland Electricity Provider Comparison</h1>
+            <p class="subtitle">Compare electricity providers and find the best deal for your home</p>
+        </header>
+
+        <section class="filters">
+            <div class="filter-group">
+                <label for="usage-slider">Monthly Usage (kWh):</label>
+                <input type="range" id="usage-slider" min="100" max="1000" value="400" step="50">
+                <span id="usage-value">400</span> kWh
+            </div>
+
+            <div class="filter-group">
+                <label for="contract-type">Contract Type:</label>
+                <select id="contract-type">
+                    <option value="all">All Types</option>
+                    <option value="fixed">Fixed Rate</option>
+                    <option value="variable">Variable Rate</option>
+                    <option value="prepay">Prepay</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="green-energy">Green Energy:</label>
+                <select id="green-energy">
+                    <option value="all">All Providers</option>
+                    <option value="true">Green Energy Only</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="sort-by">Sort By:</label>
+                <select id="sort-by">
+                    <option value="price-asc">Price (Low to High)</option>
+                    <option value="price-desc">Price (High to Low)</option>
+                    <option value="name">Provider Name</option>
+                    <option value="rating">Customer Rating</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="provider-count">0</h3>
+                <p>Providers Found</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="avg-price">€0</h3>
+                <p>Average Monthly Cost</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="best-deal">€0</h3>
+                <p>Best Deal</p>
+            </div>
+        </section>
+
+        <section class="comparison-table">
+            <table id="providers-table">
+                <thead>
+                    <tr>
+                        <th>Provider</th>
+                        <th>Contract Type</th>
+                        <th>Unit Rate (€/kWh)</th>
+                        <th>Standing Charge (€/day)</th>
+                        <th>Est. Monthly Cost</th>
+                        <th>Green Energy</th>
+                        <th>Customer Rating</th>
+                        <th>Features</th>
+                    </tr>
+                </thead>
+                <tbody id="providers-tbody">
+                    <!-- Providers will be inserted here by JavaScript -->
+                </tbody>
+            </table>
+        </section>
+
+        <section class="info-section">
+            <h2>How to Use This Comparison Tool</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>1. Set Your Usage</h3>
+                    <p>Adjust the slider to match your typical monthly electricity usage. The average Irish household uses 400-500 kWh per month.</p>
+                </div>
+                <div class="info-card">
+                    <h3>2. Filter Options</h3>
+                    <p>Choose your preferred contract type and whether you want green energy providers only.</p>
+                </div>
+                <div class="info-card">
+                    <h3>3. Compare Prices</h3>
+                    <p>The estimated monthly cost is calculated based on your usage. Sort by price to find the best deal.</p>
+                </div>
+                <div class="info-card">
+                    <h3>4. Check Features</h3>
+                    <p>Compare additional features like online account management, smart meters, and customer service ratings.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Last Updated: October 2025 | Prices are estimates and may vary. Always check with providers for current rates.</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
